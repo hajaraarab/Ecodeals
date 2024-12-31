@@ -1,9 +1,13 @@
 {
   "name": "frontend-ecodeals",
+  "type": "module",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
     "cra-template": "1.2.0",
+    "fs": "^0.0.1-security",
+    "gulp-imagemin": "^7.1.0",
+    "path": "^0.12.7",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-router-dom": "^6.28.0",
@@ -15,7 +19,8 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "images": "node compress-images.js"
   },
   "eslintConfig": {
     "extends": [
@@ -36,6 +41,12 @@
     ]
   },
   "devDependencies": {
-    "image-webpack-loader": "^8.1.0"
+    "babel-minify": "^0.5.2",
+    "image-webpack-loader": "^8.1.0",
+    "imagemin-gifsicle": "^7.0.0",
+    "imagemin-mozjpeg": "^10.0.0",
+    "imagemin-optipng": "^8.0.0",
+    "imagemin-pngquant": "^10.0.0",
+    "terser": "^5.37.0"
   }
 }
